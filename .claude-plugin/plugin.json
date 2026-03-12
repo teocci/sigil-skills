@@ -1,0 +1,14 @@
+{
+  "name": "sigil-skills",
+  "version": "1.0.0",
+  "description": "Optimized CLI workflows for the sigil codebase intelligence tool. Teaches Claude when and how to use sigil commands for token-efficient code exploration, indexing, refactoring, debugging, and code review.",
+  "author": {
+    "name": "Teocci",
+    "homepage": "https://github.com/teocci"
+  },
+  "homepage": "https://github.com/teocci/sigil-skills",
+  "repository": "https://github.com/teocci/sigil-skills",
+  "license": "MIT",
+  "keywords": ["sigil", "codebase-intelligence", "cli", "code-exploration", "token-efficient"],
+  "skills": ["./skills/"]
+}

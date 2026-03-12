@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s *)",
+      "Read(//mnt/c/Users/RTT/.claude/projects/d--Teocci-Devs-llm-skills-sigil-skills/1f63293d-9f07-48a8-8973-87720e1e08d8/tool-results/**)",
+      "Read(//d/Teocci/Devs/llm/skills//**)",
+      "Bash(cat \"/d/Teocci/Devs/llm/skills/sigil-skills/.claude/\"*)",
+      "Bash(python3 -c \"import json,sys; data=json.load\\(sys.stdin\\); [print\\(i[''''path'''']\\) for i in data.get\\(''''tree'''',[]\\) if i[''''type'''']==''''blob'''']\")",
+      "Bash(for id:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Users/RTT/AppData/Local/Temp/claude/d--Teocci-Devs-llm-skills-sigil-skills/tasks/**)",
+      "Bash(done)",
+      "Read(//d/Teocci/Devs/go/go-sigil/**)",
+      "Bash(sigil overview:*)",
+      "Bash(sigil tree:*)",
+      "Bash(sigil search:*)",
+      "Bash(sigil deps:*)",
+      "Bash(sigil outline:*)"
+    ],
+    "additionalDirectories": [
+      "d:\\Teocci\\Devs\\llm\\skills\\sigil-skills\\benchmark"
+    ]
+  }
+}
